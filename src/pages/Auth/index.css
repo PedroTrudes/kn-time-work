@@ -1,0 +1,22 @@
+.containerLogin{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.containerFormLogin{
+display: flex;
+align-items: center;
+justify-content: center;
+border: 1px solid red;
+width: 100%;
+}
+
+.containerLoginCarrossel{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
